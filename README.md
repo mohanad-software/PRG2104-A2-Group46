@@ -1,10 +1,11 @@
-# PRG2104 Assignment 2 — Group NN
+# PRG2104 Assignment 2 — Group 46
 
-- Dataset: # — name, Kaggle URL, licence
-- data/dataset.csv is: the full downloaded file / a random sample of N records (delete one)
-- Roles: Architect — ; Coder — ; Documenter —
-- Group Parameters: N = , AGG = , P = , Q4 twist =
-- Q4 interpretation (one sentence):
+- Dataset: #5 — World Food Production, https://www.kaggle.com/datasets/rafsunahmad/world-food-production, licence: TODO
+- data/dataset.csv is: the full downloaded file
+- Roles: Architect — TODO ; Coder — Mohaned Hany ; Documenter — TODO
+- Group Parameters: N = 4, AGG = median, P = 30, Q4 twist = repeat
+- Q4 interpretation (one sentence): TODO
 
 ## How to run
+
 sbt "run data/dataset.csv"
