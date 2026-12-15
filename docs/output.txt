@@ -1,0 +1,257 @@
+== DATA QUALITY ==
+read|11912
+accepted|11912
+rejected|0
+== Q1 ==
+1|World|35038073230.00
+2|Americas (FAO)|18633523410.00
+3|High-income countries|16264928394.00
+4|North America|15045342140.00
+== Q2 ==
+Afghanistan|390000.00
+Africa|13720991.00
+Africa (FAO)|13722091.00
+Albania|2283.00
+Algeria|1200.00
+Americas (FAO)|26729614.00
+Angola|13000.00
+Antigua and Barbuda|437900.00
+Argentina|1453187.00
+Armenia|577317650.00
+Asia|477693380.00
+Asia (FAO)|613163.00
+Australia|422977.53
+Austria|25124000.00
+Azerbaijan|11988.00
+Bahamas|13375.00
+Bangladesh|52000.00
+Barbados|164230.00
+Belarus|6778014.00
+Belgium|10435543.00
+Belgium-Luxembourg (FAO)|6116.00
+Belize|1579.00
+Benin|39068.00
+Bhutan|46700.00
+Bolivia|89296.20
+Bosnia and Herzegovina|4033496.00
+Botswana|53200.00
+Brazil|1024582.00
+Bulgaria|12822.00
+Burkina Faso|1117659.20
+Burundi|590258.00
+Cambodia|105974.00
+Cameroon|163559.60
+Canada|177514000.00
+Cape Verde|177994400.00
+Caribbean (FAO)|1738600.00
+Central African Republic|15192.28
+Central America (FAO)|1438.00
+Central Asia (FAO)|209321.50
+Chad|540000.00
+Chile|451078.00
+China|250940.00
+China (FAO)|397698.00
+Colombia|41461.00
+Comoros|2122987.00
+Congo|124229900.00
+Costa Rica|2474416.00
+Cote d'Ivoire|592876.00
+Croatia|1510129.30
+Cuba|3167421.00
+Czechia|54846.00
+Czechoslovakia|27610.00
+Democratic Republic of Congo|1614.00
+Denmark|103128.00
+Djibouti|3453339.20
+Dominica|3602921.00
+Dominican Republic|2222693.00
+East Timor|2222693.00
+Eastern Africa (FAO)|20275.00
+Eastern Asia (FAO)|59500.00
+Eastern Europe (FAO)|19883.00
+Ecuador|900.00
+Egypt|29400.00
+El Salvador|80700.00
+Eritrea|94000.00
+Estonia|99382.50
+Eswatini|125000.00
+Ethiopia|30692.00
+Ethiopia (former)|318292.50
+Europe|772765.00
+Europe (FAO)|176000.00
+European Union (27)|251321.00
+European Union (27) (FAO)|169299.66
+Fiji|31222200.00
+Finland|45604.50
+France|20800.00
+French Guiana|0.05
+Gabon|20426.00
+Gambia|110310610.00
+Georgia|26027128.00
+Germany|2280764.00
+Ghana|314921.00
+Greece|464159.00
+Grenada|1235600.00
+Guadeloupe|30.00
+Guatemala|12838000.00
+Guinea|294350.00
+Guinea-Bissau|44203.00
+Guyana|4216263.00
+Haiti|1413500.00
+High-income countries|35954080.00
+Honduras|245000.00
+Hungary|93940770.00
+India|7723123.00
+Indonesia|130929230.00
+Iran|2178000.00
+Iraq|68000.00
+Ireland|70654.00
+Israel|1498000.00
+Italy|410018.00
+Jamaica|41678.00
+Japan|813.00
+Jordan|20208.00
+Kazakhstan|16352.93
+Kenya|295337.84
+Kuwait|136.69
+Kyrgyzstan|336811.50
+Land Locked Developing Countries (FAO)|41000.00
+Laos|44520.00
+Latvia|69000.00
+Least Developed Countries (FAO)|170129.00
+Lebanon|14373400.00
+Lesotho|4460278.00
+Libya|68775290.00
+Lithuania|18424.00
+Low Income Food Deficit Countries (FAO)|171000.00
+Low-income countries|75300.00
+Lower-middle-income countries|3434830.00
+Luxembourg|9029122.50
+Madagascar|3044900.00
+Malawi|1168443.00
+Malaysia|3856422.00
+Maldives|7253000.00
+Mali|573077.00
+Malta|188618.50
+Mauritania|734942.44
+Mauritius|5167050.00
+Melanesia|199420.00
+Mexico|804.86
+Micronesia (FAO)|62406.00
+Micronesia (country)|331877.00
+Middle Africa (FAO)|1844896.00
+Moldova|8222232.50
+Montenegro|15549512.50
+Morocco|148673.00
+Mozambique|4000.00
+Myanmar|186.15
+Namibia|66500.00
+Nepal|8100.00
+Net Food Importing Developing Countries (FAO)|0.00
+Netherlands|90500.00
+New Caledonia|469649.00
+New Zealand|918713.00
+Nicaragua|1537638.90
+Niger|2748.21
+Nigeria|3000.00
+North America|9370604.00
+North Korea|16539291.00
+North Macedonia|23033578.00
+Northern Africa (FAO)|6388773.00
+Northern America (FAO)|111377950.00
+Northern Europe (FAO)|6713.00
+Oceania|84669110.00
+Oceania (FAO)|1992950.00
+Oman|2540553.80
+Pakistan|734000.00
+Panama|2476613.00
+Papua New Guinea|7184.00
+Paraguay|216005.00
+Peru|100.00
+Philippines|2041843.00
+Poland|126000.00
+Portugal|12171000.00
+Puerto Rico|28682.00
+Qatar|81061.00
+Reunion|6702.50
+Romania|275000.00
+Russia|89900.00
+Rwanda|229500.00
+Saint Lucia|89700.00
+Saint Vincent and the Grenadines|4523200.00
+Sao Tome and Principe|153076480.00
+Saudi Arabia|537217.00
+Senegal|334226.00
+Serbia|460598.50
+Serbia and Montenegro|721799.50
+Sierra Leone|10597100.00
+Slovakia|35942700.00
+Slovenia|4765123.00
+Small Island Developing States (FAO)|533438.00
+Somalia|116990.00
+South Africa|317712350.00
+South America|36000.00
+South America (FAO)|10743.67
+South Korea|698.64
+South Sudan|1713446.20
+South-eastern Asia (FAO)|272912.40
+Southern Africa (FAO)|40309380.40
+Southern Asia (FAO)|359169.00
+Southern Europe (FAO)|799771.20
+Spain|1162098.60
+Sri Lanka|1341394.56
+Sudan|2601445.76
+Sudan (former)|4514459.60
+Suriname|780860.00
+Sweden|1635053.00
+Switzerland|2579141.40
+Syria|414543.76
+Taiwan|774122.30
+Tajikistan|3313287.32
+Tanzania|3633888.80
+Thailand|5067367.60
+Togo|2092759.50
+Trinidad and Tobago|1865033.52
+Turkey|1651252.06
+Turkmenistan|138720.00
+USSR|1663001.00
+Uganda|662644.84
+Ukraine|38735.00
+United Arab Emirates|48907.00
+United Kingdom|824122.00
+United States|33407787.20
+Upper-middle-income countries|20688306.04
+Uruguay|6679643.80
+Uzbekistan|1194120.88
+Vanuatu|1108571.56
+Venezuela|243813.40
+Vietnam|1941002.20
+Western Africa (FAO)|249413547.80
+Western Asia (FAO)|322944.60
+Western Europe (FAO)|1629888.00
+World|36843768.80
+Yemen|19765394.00
+Yugoslavia|295376.60
+Zambia|5295117.40
+Zimbabwe|2266257.00
+== Q3 ==
+Armenia|259520322.67|584846413.33
+Asia|199346777.11|461762360.82
+Western Africa (FAO)|165417028.28|260741152.87
+Costa Rica|153140891.80|79138325.89
+Turkmenistan|137564198.71|26017526.15
+Americas (FAO)|98187952.95|26125065.59
+South America|88034757.20|219435818.57
+Libya|76018916.00|67864394.66
+World|56198366.90|46160021.76
+South Africa|51783810.33|288559849.09
+USSR|48612775.16|59434795.94
+Argentina|45799879.97|162631565.92
+Southern Africa (FAO)|43848902.86|41408929.27
+Cameroon|38569019.75|48371519.35
+Southern Europe (FAO)|38051422.77|31968419.52
+Thailand|37520388.74|22285314.46
+Switzerland|28659412.46|22160578.92
+Slovakia|18390074.08|25104138.83
+== Q4 ==
+repeat_rate|100.00
