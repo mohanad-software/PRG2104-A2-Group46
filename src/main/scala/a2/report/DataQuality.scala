@@ -1,66 +1,27 @@
 package a2.report
 
-case class DataQualityReport(
-  totalRecords: Int,
-  missingValues: Int,
-  invalidValues: Int,
-  negativeValues: Int,
-  duplicateRecords: Int,
-  inconsistentRows: Int
-)
+import a2.model.*
 
+/** Formats the DATA QUALITY section. */
 object DataQuality:
 
-  def check(data: List[List[String]]): DataQualityReport =
-
-    if data.isEmpty then
-      return DataQualityReport(0, 0, 0, 0, 0, 0)
-
-    val header = data.head
-    val records = data.tail
-
-    val validRows =
-      records.filter(_.exists(_.trim.nonEmpty))
-
-    val inconsistentRows =
-      validRows.count(_.length != header.length)
-
-    val missingValues =
-      validRows.map(_.count(_.trim.isEmpty)).sum
-
-    val completeRows =
-      validRows.filter(_.length == header.length)
-
-    val invalidValues =
-      completeRows.map { row =>
-        val invalidYear =
-          row(1).toIntOption.isEmpty
-
-        val invalidProduction =
-          row.drop(2).count(_.toDoubleOption.isEmpty)
-
-        (if invalidYear then 1 else 0) + invalidProduction
-      }.sum
-
-    val negativeValues =
-      completeRows.map { row =>
-        row.drop(2)
-          .flatMap(_.toDoubleOption)
-          .count(_ < 0)
-      }.sum
-
-    val duplicateRecords =
-      completeRows
-        .groupBy(row => (row(0).trim, row(1).trim))
-        .values
-        .map(rows => rows.size - 1)
-        .sum
-
-    DataQualityReport(
-      validRows.size,
-      missingValues,
-      invalidValues,
-      negativeValues,
-      duplicateRecords,
-      inconsistentRows
+  /** Lines for the section: read, accepted, rejected, then one line per error type. */
+  def lines(result: LoadResult): List[String] =
+    val totals = List(
+      s"read|${result.read}",
+      s"accepted|${result.accepted}",
+      s"rejected|${result.rejected}"
     )
+    val byType = result.errors
+      .groupBy(label)
+      .toList
+      .sortBy((name, _) => name)
+      .map((name, errors) => s"$name|${errors.size}")
+    totals ++ byType
+
+  private def label(error: ParseError): String =
+    error match
+      case _: WrongColumnCount => "wrong_column_count"
+      case _: MissingField     => "missing_field"
+      case _: BadNumber        => "bad_number"
+      case _: DuplicateRecord  => "duplicate"
