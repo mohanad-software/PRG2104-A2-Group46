@@ -1,3 +1,5 @@
+package a2.report
+
 case class DataQualityReport(
   totalRecords: Int,
   missingValues: Int,

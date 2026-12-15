@@ -2,7 +2,7 @@ package a2.analysis
 
 import a2.model.Row
 
-// ai-assisted: #3 (Q2 code generation)
+
 /** Q2: median rice production per entity. */
 object Median extends Analysis[Seq[(String, Double)]]:
   /** Section name. */

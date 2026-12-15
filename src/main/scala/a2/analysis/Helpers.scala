@@ -1,6 +1,5 @@
 package a2.analysis
 
-// ai-assisted: #4 (Q3 code generation)
 /** Generic helpers shared by the analyses. */
 object Helpers:
   /** The first n items in ascending order of key. */
