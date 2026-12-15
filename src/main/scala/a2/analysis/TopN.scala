@@ -2,7 +2,7 @@ package a2.analysis
 
 import a2.model.Row
 
-// ai-assisted: #2 (Q1 code generation)
+
 /** Q1: top 4 entities by total maize production. */
 object TopN extends Analysis[Seq[(String, Double)]]:
   private val N = 4

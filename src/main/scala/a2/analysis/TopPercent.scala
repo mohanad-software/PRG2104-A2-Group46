@@ -2,7 +2,7 @@ package a2.analysis
 
 import a2.model.Row
 
-// ai-assisted: #4 (Q3 code generation)
+
 /** Q3: top 30% by mean wheat, keeping those with above-average mean rice. */
 object TopPercent extends Analysis[Seq[(String, Double, Double)]]:
   private val Percent = 30
