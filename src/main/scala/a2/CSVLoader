@@ -19,7 +19,7 @@ object CsvLoader:
 
     try
       parser.getRecords.asScala
-        .map(_.toList.asInstanceOf[List[String]])
+        .map(record => record.iterator().asScala.toList)
         .toList
     finally
       parser.close()
