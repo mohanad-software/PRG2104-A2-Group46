@@ -2,6 +2,4 @@ target/
 project/target/
 .bsp/
 .idea/
-data/*.csv
-data/*.zip
-kaggle.json
+
