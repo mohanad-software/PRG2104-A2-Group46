@@ -1,14 +1,25 @@
-import scala.io.Source
+import org.apache.commons.csv.CSVFormat
+import org.apache.commons.csv.CSVParser
+import java.nio.file.Files
+import java.nio.file.Paths
+import java.nio.charset.StandardCharsets
+import scala.jdk.CollectionConverters.*
 
 object CsvLoader:
 
-  def loadCSV(): List[List[String]] =
-    val source = Source.fromFile("data/dataset.csv")
+  def loadCSV(path: String): List[List[String]] =
+
+    val reader =
+      Files.newBufferedReader(
+        Paths.get(path),
+        StandardCharsets.UTF_8
+      )
+
+    val parser = CSVParser.parse(reader, CSVFormat.DEFAULT)
 
     try
-      source.getLines()
-        .drop(1)
-        .map(_.split(",").toList)
+      parser.getRecords.asScala
+        .map(_.toList.asInstanceOf[List[String]])
         .toList
     finally
-      source.close()
+      parser.close()
