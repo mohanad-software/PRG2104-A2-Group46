@@ -3,7 +3,6 @@ import scala.io.Source
 object CsvLoader:
 
   def loadCSV(): List[List[String]] =
-
     val source = Source.fromFile("data/dataset.csv")
 
     try
