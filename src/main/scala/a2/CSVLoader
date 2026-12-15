@@ -1,0 +1,15 @@
+import scala.io.Source
+
+object CsvLoader:
+
+  def loadCSV(): List[List[String]] =
+
+    val source = Source.fromFile("data/dataset.csv")
+
+    try
+      source.getLines()
+        .drop(1)
+        .map(_.split(",").toList)
+        .toList
+    finally
+      source.close()
