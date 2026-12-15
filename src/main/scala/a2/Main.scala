@@ -5,6 +5,11 @@ package a2
 @main def analyse(args: String*): Unit =
   val path = args.headOption.getOrElse("data/dataset.csv")
   Console.err.println(s"Reading $path")
+  val records = FoodProductionLoader.load(
+    datasetSlug = "rafsunahmad/world-food-production",
+    csvFileName = "world food production.csv"
+  )
+
   // TODO: load with io, report data quality, run the Analysis instances from analysis, format with report
   println("== DATA QUALITY ==")
   println("== Q1 ==")
