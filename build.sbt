@@ -5,5 +5,5 @@ lazy val root = (project in file("."))
     name := "PRG2104-A2",
     scalacOptions ++= Seq("-Wunused:all", "-deprecation", "-feature"),
     libraryDependencies += "org.scalameta" %% "munit" % "1.0.0" % Test
-    "com.github.tototoshi" %% "scala-csv" % "2.0.0" % Test
+    "com.github.tototoshi" %% "scala-csv" % "2.0.0"
   )
