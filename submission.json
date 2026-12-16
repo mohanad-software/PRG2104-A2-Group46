@@ -1,7 +1,7 @@
 {
   "group": 46,
   "dataset": 5,
-  "distinction": "none",
+  "distinction": "D1",
   "numericColumns": ["Maize Production (tonnes)", "Rice  Production ( tonnes)", "Wheat Production (tonnes)"],
   "q1": { "entity": "Entity", "metric": "Maize Production (tonnes)", "agg": "sum" },
   "q2": { "group": "Entity", "value": "Rice  Production ( tonnes)" },
