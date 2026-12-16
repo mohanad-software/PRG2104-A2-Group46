@@ -42,11 +42,14 @@ class PipelineSuite extends munit.FunSuite:
     val lines = (1 to 10).map { i =>
       val rice = i match
         case 1 => 1
-        case 2 => 9
+        case 2|3|4 => 9
         case _ => 5
       f"E$i%02d,2000,0,$rice,${11 - i}"
     }
-    assertEquals(TopPercent.run(rowsOf(lines*)), Seq(("E02", 9.0, 9.0)))
+    assertEquals(
+      TopPercent.run(rowsOf(lines *)),
+      Seq(("E02", 9.0, 9.0), ("E03", 8.0, 9.0))
+    )
   }
 
   test("Q4 counts entities with more than one distinct year") {
