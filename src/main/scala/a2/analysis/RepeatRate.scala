@@ -2,7 +2,7 @@ package a2.analysis
 
 import a2.model.Row
 
-// ai-assisted: #3 (Q4)
+// ai-assisted: #3 (D)
 /** Q4: percentage of entities appearing in more than one year. */
 object RepeatRate extends Analysis[Double]:
   /** Section name. */

@@ -7,7 +7,7 @@ import a2.query.Query
 object TopN extends Analysis[Seq[(String, Double)]]:
   private val N = 4
 
-  // ai-assisted: #2 (Q1)
+  // ai-assisted: #2 (D)
   /** Section name. */
   val name: String = "Q1"
 
