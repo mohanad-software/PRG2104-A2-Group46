@@ -35,6 +35,7 @@ class PipelineSuite extends munit.FunSuite:
     assertEquals(Median.run(rows), Seq(("A", 2.0), ("B", 5.0)))
   }
 
+  // ai-assisted: #1 (D)
   test("Q3 keeps the top 30% by wheat whose rice is above the mean of all entities") {
     // 10 entities, so k = ceil(30 * 10 / 100) = 3. Wheat is 10, 9, 8, ... for E01, E02, ...
     // Rice is 1 (E01), 9 (E02) and 5 for all others, so the mean rice is (1 + 9 + 8 * 5) / 10 = 5.
